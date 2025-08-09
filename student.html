@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <h2>Welcome, Student!</h2>
+
+  <!-- Search Teacher -->
+  <section>
+    <h3>Search Teachers</h3>
+    <input type="text" id="searchDept" placeholder="Enter Department" />
+    <button onclick="searchTeachers()">Search</button>
+    <ul id="teacherResults"></ul>
+  </section>
+
+  <!-- View Appointments -->
+  <section>
+    <h3>Your Booked Appointments</h3>
+    <ul id="studentAppointments"></ul>
+  </section>
+
+  <!-- Send Message -->
+  <section>
+    <h3>Send Message to Teacher</h3>
+    <input type="text" id="teacherEmail" placeholder="Teacher Email" />
+    <input type="text" id="messageText" placeholder="Message" />
+    <button onclick="sendMessage()">Send</button>
+  </section>
+
+  <button onclick="logout()">Logout</button>
+
+  <script src="js/logger.js"></script>
+  <script src="js/student.js"></script>
+</body>
+</html>

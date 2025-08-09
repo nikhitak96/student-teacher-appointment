@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+</head>
+<body>
+  <h2>Welcome, Teacher!</h2>
+
+  <!-- Appointment Scheduler -->
+  <section>
+    <h3>Schedule New Appointment Slot</h3>
+    <form id="scheduleForm">
+      <input type="datetime-local" id="scheduleTime" required />
+      <input type="text" id="schedulePurpose" placeholder="Purpose (optional)" />
+      <button type="submit">Create Slot</button>
+    </form>
+  </section>
+
+  <!-- View Appointments -->
+  <section>
+    <h3>Upcoming Appointments</h3>
+    <ul id="appointmentList"></ul>
+  </section>
+
+  <!-- View Messages -->
+  <section>
+    <h3>Messages</h3>
+    <ul id="messageList"></ul>
+  </section>
+
+  <button onclick="logout()">Logout</button>
+
+  <script src="js/logger.js"></script>
+  <script src="js/teacher.js"></script>
+</body>
+</html>
